@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoLink | Diagnosis</title>
+  <meta name="description" content="Enter an OBD-II trouble code to get a plain-language explanation of the problem.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%9A%97%3C/text%3E%3C/svg%3E">
+  <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("al_theme")||"sky")}catch(e){}</script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <noscript><p class="noscript">Please enable JavaScript to use AutoLink.</p></noscript>
+  <main class="container">
+    <h1 data-i="dH"></h1>
+    <p class="lead" data-i="dS"></p>
+    <form class="card" id="diagForm" novalidate>
+      <div class="row">
+        <div><label for="make" data-i="make"></label><input id="make" placeholder="Toyota"></div>
+        <div><label for="model" data-i="model"></label><input id="model" placeholder="Corolla"></div>
+        <div><label for="year" data-i="year"></label><input id="year" type="number" value="2018"></div>
+      </div>
+      <label for="code" data-i="code"></label><input id="code" placeholder="P0300" maxlength="5">
+      <button class="btn btn-spaced" type="submit" data-i="check"></button>
+    </form>
+    <div id="out2" class="result-box" aria-live="polite"></div>
+  </main>
+</body>
+</html>

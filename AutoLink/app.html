@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AutoLink</title><link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script></head>
+<body><main class="container">
+<h1>AutoLink</h1><p id="msg" role="status"></p>
+<form class="card" data-action="register"><h2>Create account</h2><input name="name" placeholder="Name"><input name="email" placeholder="Email"><input name="password" type="password" placeholder="Password"><select name="role"><option value="owner">Truck owner</option><option value="provider">Provider</option></select><button class="btn">Register</button></form>
+<form class="card" data-action="login"><h2>Log in</h2><input name="email" placeholder="Email"><input name="password" type="password" placeholder="Password"><button class="btn">Log in</button></form>
+<form class="card" data-action="code"><h2>Diagnostic code</h2><input name="code" placeholder="P0300"><button class="btn">Look up</button></form>
+<form class="card" data-action="request"><h2>Repair request</h2><input name="plate" placeholder="Plate"><input name="model" placeholder="Truck model"><input name="description" placeholder="Problem"><input name="location" placeholder="Location"><button class="btn">Send request</button></form>
+<button class="btn" id="load">Show requests</button> <button class="btn" id="out">Log out</button>
+<div id="list"></div>
+</main></body></html>

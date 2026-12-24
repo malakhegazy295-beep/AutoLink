@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoLink | Login</title>
+  <meta name="description" content="Sign in or create an AutoLink account as a car owner or a mechanic.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%9A%97%3C/text%3E%3C/svg%3E">
+  <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("al_theme")||"sky")}catch(e){}</script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <noscript><p class="noscript">Please enable JavaScript to use AutoLink.</p></noscript>
+  <main class="container">
+    <section class="card auth">
+      <div class="auth-top">
+        <button class="link-btn" id="lang" type="button"></button>
+      </div>
+      <div class="car" data-car></div>
+      <div class="logo">Auto<span>Link</span></div>
+      <h1 class="auth-title" data-i="loginH"></h1>
+      <p class="lead" data-i="loginS"></p>
+      <form id="authForm" novalidate>
+        <div id="nameBox" hidden><label for="name" data-i="name"></label><input id="name" autocomplete="name"></div>
+        <div id="roleBox" hidden><label for="role" data-i="role"></label><select id="role"><option value="owner" data-i="rOwner"></option><option value="mechanic" data-i="rMech"></option></select></div>
+        <label for="email" data-i="email"></label><input id="email" type="email" autocomplete="email">
+        <label for="pass" data-i="pass"></label><input id="pass" type="password" autocomplete="current-password">
+        <div id="msg" role="alert"></div>
+        <button class="btn full btn-spaced" id="go" type="submit"></button>
+      </form>
+      <div class="center"><button class="link-btn" id="sw" type="button"></button></div>
+    </section>
+  </main>
+</body>
+</html>

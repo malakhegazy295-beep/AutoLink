@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoLink | Request</title>
+  <meta name="description" content="Send a repair request to a mechanic and share your location.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%9A%97%3C/text%3E%3C/svg%3E">
+  <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("al_theme")||"sky")}catch(e){}</script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <noscript><p class="noscript">Please enable JavaScript to use AutoLink.</p></noscript>
+  <main class="container">
+    <h1 data-i="rH"></h1>
+    <p class="lead" data-i="rS"></p>
+    <form class="card" id="reqForm">
+      <div class="row">
+        <div><label for="svc" data-i="service"></label><select id="svc" data-sv="" required></select></div>
+        <div><label for="mech" data-i="mech"></label><select id="mech"></select></div>
+      </div>
+      <div class="row">
+        <div><label for="area" data-i="area"></label><input id="area" required></div>
+        <div><label for="date" data-i="date"></label><input id="date" type="date" required></div>
+      </div>
+      <label for="desc" data-i="desc"></label><textarea id="desc" rows="3"></textarea>
+
+      <div class="gps-box">
+        <button type="button" class="btn gps-btn" id="getLoc"></button>
+        <div id="locStatus" role="status"></div>
+      </div>
+
+      <button class="btn btn-spaced" type="submit" data-i="send"></button>
+    </form>
+  </main>
+</body>
+</html>
